@@ -44,14 +44,6 @@
       width: 250px;
       z-index: 1000;
     }
-
-    .riinumentaiko {
-      position: absolute;
-      right: 230px;
-      top: 8px;
-      width: 160px;
-      z-index: 1000;
-    }
   </style>
   <body style="background-image: url('<%= asset_path("bg-ichigo.gif") %>');">
   <nav class="navbar navbar-expand-lg navbar-dark bg-primary">
@@ -72,7 +64,6 @@
     <div class="container">
       <%= image_tag "koroyagi.png",class: "koroyagi-fixed" %>
       <%= image_tag "koroyagi-tyourou.png",class: "koroyagi-tyourou" %>
-      <%= image_tag "riinumentaiko.png",class: "riinumentaiko" %>
       <%= yield %>
     </div>
   </body>
