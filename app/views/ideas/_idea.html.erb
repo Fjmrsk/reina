@@ -1,17 +1,17 @@
 <div id="<%= dom_id idea %>">
   <p>
-    <strong>Name:</strong>
+    <strong>名前:</strong>
     <%= idea.name %>
   </p>
 
   <p>
-    <strong>Description:</strong>
+    <strong>説明:</strong>
     <%= idea.description %>
   </p>
 
   <p>
-    <strong>Picture:</strong>
-    <%= image_tag(idea.picture_url, class: "img-fluid") if idea.picture? %>
+    <strong>写真:</strong>
+    <%= image_tag(idea.picture_url, class: "img-fluid rounded d-block") if idea.picture? %>
   </p>
 
 </div>

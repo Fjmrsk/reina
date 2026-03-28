@@ -2,15 +2,15 @@
 
 <% content_for :title, "Ideas" %>
 
-<h1>Ideas</h1>
+<h1>アイデア</h1>
 
 <div id="ideas">
   <% @ideas.each do |idea| %>
     <%= render idea %>
     <p>
-      <%= link_to "Show this idea", idea %>
+      <%= link_to "詳細", idea %>
     </p>
   <% end %>
 </div>
 
-<%= link_to "New idea", new_idea_path %>
+<%= link_to "新しいアイデア", new_idea_path, class: "btn btn-danger" %>

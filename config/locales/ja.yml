@@ -1,0 +1,10 @@
+
+ja:
+  activerecord:
+    models:
+      idea: アイデア
+    attributes:
+      idea:
+        name: 名前
+        description:  説明
+        picture: 写真

@@ -3,8 +3,8 @@
 <%= render @idea %>
 
 <div>
-  <%= link_to "Edit this idea", edit_idea_path(@idea) %> |
-  <%= link_to "Back to ideas", ideas_path %>
+  <%= link_to "編集", edit_idea_path(@idea), class: "btn btn-light" %> |
+  <%= link_to "戻る", ideas_path, class: "btn btn-light" %>
 
-  <%= button_to "Destroy this idea", @idea, method: :delete %>
+  <%= button_to "消す", @idea, class: "btn btn-primary", method: :delete %>
 </div>
