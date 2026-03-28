@@ -32,18 +32,16 @@
     .koroyagi-fixed {
       position: fixed;
       right: 0px;
-      top: 340px;
+      bottom: 30px;
       width: 300px;
       z-index: 1000;
     }
 
-    .koroyagi-tyourou {
-      position: absolute;
-      right: 15px;
-      top: 10px;
-      width: 250px;
-      z-index: 1000;
-    }
+      @media (max-width: 992px) {
+        .koroyagi-fixed {
+          width: 200px;
+        }
+      }
   </style>
   <body style="background-image: url('<%= asset_path("bg-ichigo.gif") %>');">
   <nav class="navbar navbar-expand-lg navbar-dark bg-primary">
@@ -63,7 +61,6 @@
 </nav>
     <div class="container">
       <%= image_tag "koroyagi.png",class: "koroyagi-fixed" %>
-      <%= image_tag "koroyagi-tyourou.png",class: "koroyagi-tyourou" %>
       <%= yield %>
     </div>
   </body>
